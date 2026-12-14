@@ -18,12 +18,12 @@ reposwarm new --local && reposwarm investigate my-app
 | Repo | What it does |
 |------|-------------|
 | [**reposwarm**](https://github.com/reposwarm/reposwarm) | Core engine — Temporal workflows + AI analysis worker |
-| [**reposwarm-cli**](https://github.com/reposwarm/reposwarm-cli) | CLI — setup, investigate, diagnose, view results. Single binary, zero deps |
+| [**reposwarm-cli**](https://github.com/reposwarm/reposwarm-cli) | CLI — setup, investigate, diagnose, view results. Single binary |
 | [**reposwarm-api**](https://github.com/reposwarm/reposwarm-api) | REST API server for repos, workflows, prompts, and wiki |
 | [**reposwarm-ui**](https://github.com/reposwarm/reposwarm-ui) | Next.js dashboard for browsing investigations and results |
 | [**reposwarm-askbox**](https://github.com/reposwarm/reposwarm-askbox) | AI agent for querying architecture docs via natural language |
 | [**ask-cli**](https://github.com/reposwarm/ask-cli) | CLI for querying architecture docs — the read side of RepoSwarm |
-| [**e2e-arch-hub**](https://github.com/reposwarm/e2e-arch-hub) | E2E test architecture hub (generated `.arch.md` output) |
+| [**reposwarm-deploy-templates**](https://github.com/reposwarm/reposwarm-deploy-templates) | Production deployment templates — Terraform (AWS ECS, AWS EKS, VM) and a Helm chart |
 
 ## How It Works
 
