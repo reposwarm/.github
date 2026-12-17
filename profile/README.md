@@ -27,7 +27,7 @@ reposwarm new --local && reposwarm investigate my-app
 
 ## How It Works
 
-Point RepoSwarm at your repos. It clones, detects the repo type (backend, frontend, mobile, infra, library), picks specialized analysis prompts, and sends the codebase to an LLM for deep architecture analysis. The output — clean, structured `.arch.md` files — gets committed to a results hub repo that your agents can reference.
+Point RepoSwarm at your repos. It clones, picks the analysis prompts for the repo's configured type (backend, frontend, mobile, infra, library; generic when none is set), and sends the codebase to an LLM for deep architecture analysis. The output — clean, structured `.arch.md` files — gets committed to a results hub repo that your agents can reference.
 
 Investigations run as Temporal workflows with automatic retries, incremental updates (only re-analyzes repos with new commits), and parallel execution across your entire portfolio. Supports Anthropic, Amazon Bedrock, and LiteLLM as providers.
 
