@@ -6,7 +6,9 @@ RepoSwarm is an AI-powered platform that automatically analyzes your entire code
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/reposwarm/reposwarm-cli/main/install.sh | sh
-reposwarm new --local && reposwarm investigate my-app
+reposwarm new --local
+reposwarm repos add my-app --url https://github.com/org/my-app
+reposwarm investigate my-app
 ```
 
 🎬 [**Watch the demo →**](https://www.youtube.com/watch?v=rOMf9xvpgtc) · 📋 [**Sample output →**](https://github.com/royosherove/repo-swarm-sample-results-hub)
