@@ -31,4 +31,4 @@ Point RepoSwarm at your repos. It clones, picks the analysis prompts for the rep
 
 Investigations run as Temporal workflows with automatic retries, incremental updates (only re-analyzes a repo when it has new commits, its branch changed, or a prompt version changed), and parallel execution across your entire portfolio. Supports Anthropic, Amazon Bedrock, and LiteLLM as providers.
 
-All Docker images are multi-arch (`linux/amd64` + `linux/arm64`) and published automatically on every push to `main`.
+All Docker images are multi-arch (`linux/amd64` + `linux/arm64`) and published automatically on every push to `main` that changes code (a change to docs alone publishes nothing).
