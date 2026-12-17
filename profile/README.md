@@ -29,8 +29,8 @@ reposwarm investigate my-app
 
 ## How It Works
 
-Point RepoSwarm at your repos. It clones, detects the repo type (backend, frontend, mobile, infra, library), picks specialized analysis prompts, and sends the codebase to an LLM for deep architecture analysis. The output — clean, structured `.arch.md` files — gets committed to a results hub repo that your agents can reference.
+Point RepoSwarm at your repos. It clones, picks the analysis prompts for the repo's configured type (backend, frontend, mobile, infra, library; generic when none is set), and sends the codebase to an LLM for deep architecture analysis. The output — clean, structured `.arch.md` files — gets committed to a results hub repo that your agents can reference.
 
-Investigations run as Temporal workflows with automatic retries, incremental updates (only re-analyzes repos with new commits), and parallel execution across your entire portfolio. Supports Anthropic, Amazon Bedrock, and LiteLLM as providers.
+Investigations run as Temporal workflows with automatic retries, incremental updates (only re-analyzes a repo when it has new commits, its branch changed, or a prompt version changed), and parallel execution across your entire portfolio. Supports Anthropic, Amazon Bedrock, and LiteLLM as providers.
 
-All Docker images are multi-arch (`linux/amd64` + `linux/arm64`) and published automatically on every push to `main`.
+All Docker images are multi-arch (`linux/amd64` + `linux/arm64`) and published automatically on every push to `main` that changes code (a change to docs alone publishes nothing).
